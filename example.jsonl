@@ -1,0 +1,12 @@
+{"id":"s1","stream":"demo","observed":1700000000,"healthy":true,"latency_ms":120}
+{"id":"s2","stream":"demo","observed":1700000060,"healthy":true,"latency_ms":140}
+{"id":"s3","stream":"demo","observed":1700000120,"healthy":true,"latency_ms":150}
+{"id":"s4","stream":"demo","observed":1700000180,"healthy":true,"latency_ms":1250}
+{"id":"s5","stream":"demo","observed":1700000240,"healthy":true,"latency_ms":200}
+{"id":"s6","stream":"demo","observed":1700000300,"healthy":true,"latency_ms":230}
+{"id":"s7","stream":"demo","observed":1700000360,"healthy":true,"latency_ms":115}
+{"id":"s8","stream":"demo","observed":1700000420,"healthy":false,"latency_ms":135}
+{"id":"s9","stream":"demo","observed":1700000480,"healthy":true,"latency_ms":106}
+{"id":"s10","stream":"demo","observed":1700000540,"healthy":true,"latency_ms":180}
+{"id":"s11","stream":"demo","observed":1700000600,"healthy":true,"latency_ms":120}
+{"id":"s12","stream":"demo","observed":1700000660,"healthy":true,"latency_ms":116}
